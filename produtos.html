@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="Explore os produtos da KambaMart.">
+  <title>Produtos | KambaMart</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="KambaMart início"><span class="brand-mark">K</span>Kamba<span>Mart</span></a>
+    <form class="search" id="searchForm">
+      <select id="categoryFilter" aria-label="Filtrar por categoria"><option value="">Todas categorias</option></select>
+      <input id="searchInput" placeholder="O que procura hoje?" aria-label="Pesquisar produtos">
+      <button aria-label="Pesquisar">⌕</button>
+    </form>
+    <div class="top-actions">
+      <a class="plain-btn" data-seller-link href="gestao.html" hidden>⚙ Gestão</a>
+      <a class="plain-btn login-trigger" data-login-link href="login.html">Entrar</a>
+      <button class="plain-btn" data-logout type="button" hidden>Sair</button>
+      <button class="cart-button" id="cartOpen">🛒 Carrinho <b id="cartCount">0</b></button>
+    </div>
+  </header>
+  <nav class="nav">
+    <a href="produtos.html#categorias">Categorias</a>
+    <a href="produtos.html#produtos">Produtos</a>
+    <a href="compra-internacional.html">Compra internacional</a>
+    <a href="criadores.html">Criadores</a>
+  </nav>
+  <main>
+    <section class="section" id="categorias">
+      <div class="section-title">
+        <div><span class="eyebrow">Explore</span><h1>Compre por categoria</h1></div>
+        <span class="muted">Escolha uma área para começar</span>
+      </div>
+      <div id="categoryGrid" class="category-grid"></div>
+    </section>
+    <section class="section products-section" id="produtos">
+      <div class="section-title">
+        <div><span class="eyebrow">Selecção KambaMart</span><h2>Produtos em destaque</h2></div>
+        <span class="muted" id="productCount"></span>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+      <div class="empty hidden" id="emptyProducts">Não encontrámos produtos com esses critérios.</div>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="index.html"><span class="brand-mark">K</span>Kamba<span>Mart</span></a>
+    <span>Compras online em Angola</span>
+    <span>© <span id="year"></span> KambaMart</span>
+  </footer>
+  <div class="scrim hidden" id="scrim"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Carrinho de compras">
+    <div class="drawer-head">
+      <h2>O seu carrinho</h2>
+      <button class="icon-btn" data-close>×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="drawer-foot">
+      <div class="total-row"><span>Total estimado</span><strong id="cartTotal">0 Kz</strong></div>
+      <button class="primary-btn" id="checkoutBtn">Continuar</button>
+    </div>
+  </aside>
+  <section class="modal hidden" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-head">
+      <h2 id="checkoutTitle">Finalizar encomenda</h2>
+      <button class="icon-btn" data-close>×</button>
+    </div>
+    <form id="checkoutForm" class="form-grid">
+      <label>Nome completo<input name="name" required></label>
+      <label>Telefone<input name="phone" required type="tel" placeholder="+244"></label>
+      <label>Província<input name="province" required></label>
+      <label>Município<input name="municipality" required></label>
+      <label class="full">Morada de entrega<input name="address" required></label>
+      <p class="form-note full">Pagamento expresso será activado após integração com o operador. Esta demonstração não cobra pagamentos.</p>
+      <button class="primary-btn full" type="submit">Registar pedido demonstrativo</button>
+      <p class="form-note full" id="checkoutMessage"></p>
+    </form>
+  </section>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>

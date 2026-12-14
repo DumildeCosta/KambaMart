@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="KambaMart — compras simples em Angola.">
+  <title>KambaMart | Início</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="KambaMart início"><span class="brand-mark">K</span>Kamba<span>Mart</span></a>
+    <div class="top-actions">
+      <a class="plain-btn" data-seller-link href="gestao.html" hidden>⚙ Gestão</a>
+      <a class="plain-btn login-trigger" data-login-link href="login.html">Entrar</a>
+      <button class="plain-btn" data-logout type="button" hidden>Sair</button>
+    </div>
+  </header>
+  <nav class="nav">
+    <a href="produtos.html#categorias">Categorias</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="compra-internacional.html">Compra internacional</a>
+    <a href="criadores.html">Criadores</a>
+  </nav>
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">A sua loja online em Angola</span>
+        <h1>Encontre o que precisa.<br><em>Compre com confiança.</em></h1>
+        <p>Produtos para casa, trabalho, tecnologia e muito mais — num só lugar.</p>
+        <a class="primary-btn" href="produtos.html">Explorar produtos</a>
+      </div>
+      <div class="hero-art">
+        <img class="hero-photo" src="assets/shopping.jpg" alt="Cliente escolhe produtos frescos num mercado" fetchpriority="high">
+        <span class="floating f1">📦 Entrega em Angola</span>
+        <span class="floating f2">✦ Compra segura</span>
+      </div>
+    </section>
+    <section class="section home-links">
+      <div class="section-title">
+        <div><span class="eyebrow">KambaMart</span><h2>O que procura hoje?</h2></div>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="produtos.html#categorias"><img class="home-link-photo" src="assets/shopping.jpg" alt="" loading="lazy"><strong>Ver categorias e produtos</strong></a>
+        <a class="category-card" href="compra-internacional.html"><img class="home-link-photo" src="assets/delivery-package.jpg" alt="" loading="lazy"><strong>Encomendar do exterior</strong></a>
+        <a class="category-card" href="criadores.html"><img class="home-link-photo" src="assets/stationery.jpg" alt="" loading="lazy"><strong>Publicar como criador</strong></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="index.html"><span class="brand-mark">K</span>Kamba<span>Mart</span></a>
+    <span>Compras online em Angola</span>
+    <span>© <span id="year"></span> KambaMart</span>
+  </footer>
+</body>
+</html>

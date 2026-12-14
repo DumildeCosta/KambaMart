@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="Solicite uma cotação de produtos internacionais.">
+  <title>Compra internacional | KambaMart</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <script src="international.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="KambaMart início"><span class="brand-mark">K</span>Kamba<span>Mart</span></a>
+    <div class="top-actions">
+      <a class="plain-btn" data-seller-link href="gestao.html" hidden>⚙ Gestão</a>
+      <a class="plain-btn login-trigger" data-login-link href="login.html">Entrar</a>
+      <button class="plain-btn" data-logout type="button" hidden>Sair</button>
+    </div>
+  </header>
+  <nav class="nav">
+    <a href="produtos.html#categorias">Categorias</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="compra-internacional.html">Compra internacional</a>
+    <a href="criadores.html">Criadores</a>
+  </nav>
+  <main>
+    <section class="section intl-section" id="compra-internacional">
+      <div class="intl-card">
+        <div class="intl-intro">
+          <span class="eyebrow">KambaMart sob pedido</span>
+          <h1>Procura um produto internacional?</h1>
+          <p>Envie os dados do artigo. A nossa equipa analisará o pedido e poderá apresentar uma cotação.</p>
+          <img class="intl-photo" src="assets/delivery-package.jpg" alt="Caixa pronta para expedição" loading="lazy">
+        </div>
+        <form class="form-grid" id="internationalForm">
+          <label>Produto desejado *
+            <input name="product" required maxlength="160" placeholder="Nome ou descrição">
+          </label>
+          <label>Fabricante
+            <input name="manufacturer" maxlength="120" placeholder="Marca / fabricante">
+          </label>
+          <label>Número de série ou referência
+            <input name="serial" maxlength="100" placeholder="Modelo, SKU ou série">
+          </label>
+          <label>Quantidade *
+            <input name="quantity" required type="number" min="1" value="1">
+          </label>
+          <label class="full">Imagem de referência
+            <input name="image" type="file" accept="image/png,image/jpeg,image/webp">
+          </label>
+          <label class="full">Observações
+            <textarea name="notes" rows="3" placeholder="Tamanho, cor, aplicação ou outros detalhes"></textarea>
+          </label>
+          <button class="primary-btn full" type="submit">Preparar solicitação</button>
+          <p class="form-note full" id="requestMessage" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="index.html"><span class="brand-mark">K</span>Kamba<span>Mart</span></a>
+    <span>Compras online em Angola</span>
+    <span>© <span id="year"></span> KambaMart</span>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>

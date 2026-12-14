@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="Área demonstrativa de gestão KambaMart.">
+  <title>Gestão | KambaMart</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <script src="gestao.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="KambaMart início"><span class="brand-mark">K</span>Kamba<span>Mart</span></a>
+    <div class="top-actions">
+      <a class="plain-btn" data-seller-link href="gestao.html" hidden>⚙ Gestão</a>
+      <a class="plain-btn login-trigger" data-login-link href="login.html">Entrar</a>
+      <button class="plain-btn" data-logout type="button" hidden>Sair</button>
+    </div>
+  </header>
+  <nav class="nav">
+    <a href="produtos.html#categorias">Categorias</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="compra-internacional.html">Compra internacional</a>
+    <a href="criadores.html">Criadores</a>
+  </nav>
+  <main>
+    <section class="section" id="accessDenied" hidden>
+      <div class="admin-card">
+        <h1>Acesso reservado a vendedores</h1>
+        <p class="form-note">Entre numa conta de vendedor para consultar esta área.</p>
+        <a class="primary-btn" href="login.html">Ir para o login</a>
+      </div>
+    </section>
+    <section class="section" id="sellerDashboard" hidden>
+      <div class="section-title">
+        <div><span class="eyebrow">Área demonstrativa</span><h1>Gestão da loja</h1></div>
+        <span class="muted" id="sellerAccount"></span>
+      </div>
+      <div class="admin-tabs">
+        <button class="active" data-tab="dashboard">Resumo</button>
+        <button data-tab="products">Produtos</button>
+        <button data-tab="orders">Vendas</button>
+      </div>
+      <div id="adminContent"></div>
+      <p class="form-note">Área demonstrativa: gestão de produtos e vendas precisa de um servidor para guardar alterações reais.</p>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="index.html"><span class="brand-mark">K</span>Kamba<span>Mart</span></a>
+    <span>Compras online em Angola</span>
+    <span>© <span id="year"></span> KambaMart</span>
+  </footer>
+</body>
+</html>

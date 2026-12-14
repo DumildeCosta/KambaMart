@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <title>Entrar | KambaMart</title>
+  <link rel="stylesheet" href="login.css">
+  <script src="login.js" defer></script>
+</head>
+<body>
+  <main class="login-modal" role="main">
+    <a class="login-close" href="index.html" aria-label="Voltar à loja">×</a>
+    <section class="welcome-screen" id="welcomeScreen" aria-labelledby="welcomeTitle">
+      <div class="welcome-brand">
+        <a class="brand login-brand" href="index.html" aria-label="KambaMart início"><span class="brand-mark">K</span>Kamba<span>Mart</span></a>
+      </div>
+      <div class="welcome-copy">
+        <span class="eyebrow">Antes de entrar</span>
+        <h2 id="welcomeTitle">Tudo o que precisa,<br><em>num só lugar.</em></h2>
+        <p>Descubra produtos locais e internacionais, acompanhe as suas encomendas e faça compras com mais segurança.</p>
+        <div class="welcome-benefits" aria-label="Benefícios da conta">
+          <article><b>01</b><span><strong>Encomendas</strong>Acompanhe cada pedido.</span></article>
+          <article><b>02</b><span><strong>Favoritos</strong>Guarde os seus produtos.</span></article>
+          <article><b>03</b><span><strong>Suporte</strong>Receba ajuda da equipa.</span></article>
+        </div>
+        <button class="welcome-next" type="button" id="welcomeNext">Continuar para o login <span>→</span></button>
+      </div>
+      <div class="welcome-art" aria-hidden="true">
+        <div class="welcome-orbit"></div>
+        <div class="welcome-bag">🛍️</div>
+        <span class="welcome-float float-one">✦ Compra segura</span>
+        <span class="welcome-float float-two">📦 Entrega em Angola</span>
+      </div>
+    </section>
+    <section class="login-art" aria-label="Apresentação KambaMart">
+      <a class="brand login-brand" href="index.html" aria-label="KambaMart início"><span class="brand-mark">K</span>Kamba<span>Mart</span></a>
+      <div class="login-art-copy">
+        <span class="eyebrow">Bem-vindo de volta</span>
+        <h2>As suas compras.<br><em>Mais perto.</em></h2>
+        <p>Entre para acompanhar pedidos, guardar favoritos e finalizar compras com rapidez.</p>
+      </div>
+      <div class="login-badge"><b>★</b><span>Compra segura<br><strong>com KambaMart</strong></span></div>
+    </section>
+    <section class="login-panel">
+      <header class="login-heading">
+        <span class="eyebrow">Conta KambaMart</span>
+        <h1 id="loginTitle">Entrar</h1>
+        <p id="loginSubtitle">Acesse a sua conta para continuar.</p>
+      </header>
+      <form class="login-form" id="loginForm">
+        <div class="login-field" id="nameField" hidden>
+          <label for="loginName">Nome completo</label>
+          <input id="loginName" name="name" autocomplete="name" placeholder="Como devemos chamar-te?">
+        </div>
+        <div class="login-field" id="accountTypeField" hidden>
+          <label for="accountType">Tipo de conta</label>
+          <select id="accountType" name="accountType">
+            <option value="customer">Cliente</option>
+            <option value="seller">Vendedor</option>
+          </select>
+        </div>
+        <div class="login-field">
+          <label for="loginEmail">Email ou telefone</label>
+          <input id="loginEmail" name="email" required autocomplete="username" placeholder="exemplo@email.com">
+        </div>
+        <div class="login-field">
+          <div class="password-label"><label for="loginPassword">Palavra-passe</label><button type="button" id="forgotPassword">Esqueceu-se?</button></div>
+          <div class="password-wrap"><input id="loginPassword" name="password" required type="password" autocomplete="current-password" minlength="6" placeholder="••••••••"><button type="button" id="togglePassword" aria-label="Mostrar palavra-passe">◉</button></div>
+        </div>
+        <label class="login-check" id="rememberRow"><input type="checkbox" name="remember"><span>Manter sessão iniciada</span></label>
+        <button class="login-submit" type="submit" id="loginSubmit">Entrar na conta</button>
+        <p class="login-message" id="loginMessage" aria-live="polite"></p>
+      </form>
+      <div class="login-divider"><span>ou continue com</span></div>
+      <button class="social-login" type="button" id="googleLogin"><b>G</b> Continuar com Google</button>
+      <p class="login-switch"><span id="switchText">Ainda não tem conta?</span> <button type="button" id="loginSwitch">Criar conta</button></p>
+      <p class="login-message">Autenticação demonstrativa: permissões reais exigem validação num servidor.</p>
+    </section>
+  </main>
+</body>
+</html>
